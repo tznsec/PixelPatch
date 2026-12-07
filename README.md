@@ -1,8 +1,12 @@
-# Pixel Patch: Code & Copper 1.3 — Historia i Montaż
+# Pixel Patch: New Chapter 1.4
 
-Pixel-artowy symulator serwisu komputerowego. **Code & Copper 1.3 — Historia i Montaż** to najnowsza stabilna wersja; starsze buildy zostają online.
+Pixel-artowy symulator serwisu komputerowego. **New Chapter 1.4** to najnowsza stabilna wersja; starsze buildy zostają online.
 
 - **Strona:** https://tznsec.github.io/PixelPatch/
+- **New Chapter 1.4 (v1.4-new-chapter):**
+  - Instalator PC (wybór wersji): https://github.com/tznsec/PixelPatch/releases/download/v1.4-new-chapter/PixelPatchSetup.exe
+  - PC: https://github.com/tznsec/PixelPatch/releases/download/v1.4-new-chapter/PixelPatch.exe
+  - Android: https://github.com/tznsec/PixelPatch/releases/download/v1.4-new-chapter/PixelPatch.apk
 - **Code & Copper 1.3 — Historia i Montaż (v1.3-story-build):**
   - Instalator PC (wybór wersji): https://github.com/tznsec/PixelPatch/releases/download/v1.3-story-build/PixelPatchSetup.exe
   - PC: https://github.com/tznsec/PixelPatch/releases/download/v1.3-story-build/PixelPatch.exe
@@ -39,6 +43,16 @@ Pixel-artowy symulator serwisu komputerowego. **Code & Copper 1.3 — Historia i
 ## Wyzwanie
 
 TZNsec i K2STUDIO wybrały po jednym przedstawicielu — **V0idVex** i **Kormeliuszk**. To oni rzucili sobie wyzwanie: w 365 dni zrobić grę od zera i doprowadzić ją do premiery na Steam. Pixel Patch jest publicznym zapisem tej drogi.
+
+## Nowe w 1.4 — New Chapter
+
+- **Tryby Singleplayer: Fabuła i Free Build** — Tryb Fabularny startuje od razu długą cutscenką oprowadzającą po mieście, sklepie, warsztacie i zasadach; Free Build daje 10 000 zł, odblokowane pokoje i wszystkie miasta od startu.
+- **5 Rozdziałów (Chapter I–V) i filmowe cutscenki** — karty tytułowe rozdziałów, pasy letterbox 16:9, żywa kamera przełączająca się po lokacjach oraz duży portret mówiącej postaci w lewym dolnym rogu.
+- **3 różne miasta do odblokowania + animacja koła na dworcu** — Stare Miasto, Centrum i Port mają osobne układy budynków i wymagają reputacji lub wykupu dostępu; przejazd na dworcu ma płynną animację zamykającego i otwierającego się koła (iris wipe) z pociągiem.
+- **Sklep z częściami PC „Elektro-Halina”** — dedykowany sklep z częściami na mieście + pełny zapas wszystkich tierów na start.
+- **Przebudowana jazda autem i ruch uliczny** — mniejsze, realistyczne auto z animacją zawieszenia i kół, 2 czyste pasy ruchu (4 auta, zero jazdy środkiem), twarde kolizje bez ciągłego tłuczenia się, poprawiona zebra dla pieszych.
+- **UI 2.0, Ekwipunek z postacią i animacje** — customowe animacje otwierania każdego UI, nowy Ekwipunek z podglądem Twojej postaci i statystykami, widgety HUD z ikonkami pixel-art, zakładki kategorii w Ustawieniach, bannery reklamowe na mieście, odświeżony Paczkomat/Sklep/Automat oraz opcjonalne animowane screeny w tle Main Menu (domyślnie wyłączone w Ustawieniach).
+- **Grafika, CRT i muzyka 22 kHz** — 8-kierunkowy phosphor bloom, realistyczniejsze oświetlenie i mniejsze proporcjonalne postacie z animacją chodzenia NPC, cieplejszy soundtrack synthwave/lo-fi 22 kHz.
 
 ## Nowe w 1.3 — Historia i Montaż
 
